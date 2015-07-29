@@ -1,12 +1,20 @@
 Q1: Why test data at rest rather than before it gets to Hadoop?
 
-Answer: data should be tested in both places.   But specifically:
-   * Testing of data distributions doesn't work any better when done in the ETL process since many bad distributions can't be detected until enough data has passed that some will have already been loaded.
-   * Hadoop has more ways of expressing a test against data at rest than ETL processes have
-   * What is at rest is what is ultimately loaded - and can reveal processes hidden from an ETL-based detection method: like data transformed, but never loaded; data loaded twice, etc.
-   * Certain types of tests don't apply to ETL at all - age of stats on tables, table naming conventions, table security, etc.
+Answer: data should be tested in both places, but it can be most reliably & effectively tested within its target location since Hadoop has more ways of expressing a test against data at rest than ETL processes have, and have access to all data that's been loaded, not just a single batch.  Specifically:
+   * Testing of uniqueness & completeness doesn't work as well in the ETL process since a tested-file may get loaded twice, dropped before load, or in the case of uniqueness may require analysis of multiple batches.
+   * Testing of data distributions can be problematic within ETL since the distribution problem may not be revealed until enough data has been processed that some has already been loaded.
+   * Policy testing doesn't even apply to ETL at all.  This includes directory, file & table naming conventions, ownership, file types, compression, security, completeness & freshness of stats, etc.
    * Certain types of tests are difficult to write and get good performance for within ETL - like foreign key constraints across two tables.
-   * Certain types of tests are extremely difficult to write for ETL accurately, simply and in a performant fashion.  For example, a test for uniqueness of data within a fact table can be a challenge if that table get loaded many times a day: since a test may have to span batches of data.
+   * Consistency testing between two peer tables (ex: for failover in two separate clusters) with a single ETL process loaded data into one - isn't even possible.
+  
+
+Q2: What types of tests should still be performed within the ETL process?
+
+Answer: since the cost of repair is generally lower when invalid data is caught by the ETL, whatever can be effectively tested at that stage should be.  This includes, for example:
+   * testing of logic conditions completely contained within a single batch of data
+   * testing of field formats, lengths, valid values, unknown values, min & max values, etc
+   * testing of foreign key relationships when practical
+
 
 Q2: Why not write all test results directly into Hadoop rather than SQLite?
 
