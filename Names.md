@@ -10,3 +10,5 @@
    * Inspector-?
    * ChiefInspector?
 * inspired by famous, or not so famous private investigators, detectives, etc?
+* more examples:
+   * [Ironside](https://en.wikipedia.org/wiki/Ironside_(1967_TV_series))
