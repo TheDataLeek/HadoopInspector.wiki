@@ -11,6 +11,9 @@
 * Python modules in table-folders
 * Python modules
 
+#### Test Generator
+* Generate tests from DDL, config
+
 #### Test Result Database
 * Annotation tables
 * Test Result Tables
