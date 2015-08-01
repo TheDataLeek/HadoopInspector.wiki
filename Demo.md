@@ -1,7 +1,7 @@
 Here's the demo tests of a demo user database I'm planning to build:
 
-run_results 
-    static data:
+run_results - all of this is in a single flat table, I'm showing this looking hierarchical just to show the different sets of columns that will all be in this table.
+    - static data:
         instance_name
         database_name
         table_name
@@ -10,13 +10,13 @@ run_results
         check_policy_type           - quality, data-management, security, etc
         check_type                  - rule or profile(?)
         check_config
-    run data:
+    - run data:
         run_start_timestamp
         run_mode    - incremental
-    run table data:
+    - run table data:
         partition key
         partition value
-    run check data:
+    - run check data:
         run_check_start_timestamp
         run_check_end_timestamp
         run_check_mode              - incremental or full
@@ -24,8 +24,8 @@ run_results
         run_check_violation_cnt
         run_check_anomaly_score     - 0 to 100
         run_check_severity_score    - 0 to 100
-    annotation data
-        
+    - annotation data
+        validated                   - True, False
     
 
 
