@@ -9,9 +9,12 @@
 * Must be in check_dir
 * Filename must start with 'setup_'
 * Must be identified within registry file for table with a check_type of 'setup'
+* Otherwise can be in written in any language
 
 # Runner to Setup Interface:
-* Env Vars provided by runner:
+* All communication is through environmental variables set by the runner. 
+* Since the setup may be provided by the local user, it can implement other methods of control - its own config file, etc.
+* Environmental variables set by the runner for a setup check:
    * hapinsp_instance
    * hapinsp_database
    * hapinsp_table
@@ -19,6 +22,7 @@
    * hapinsp_tablecustom_[setup var name]_prior
 
 # Setup to Runner Interface:
+* All communication back to the runner is through a JSON structure printed by the setup check - and captured by the runner.  The only other data captured by the runner is the setup's return code.
 * Example JSON struct printed by setup:
    * { "rc": "?",
        "table_status": "inactive",
