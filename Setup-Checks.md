@@ -17,7 +17,7 @@
    * hapinsp_tablecustom_[setup var name]_prior
 
 # Setup to Runner Interface:
-* json struct printed by setup:
+* Example JSON struct printed by setup:
    * { "rc": "?",
        "table_status": "inactive",
        "hapinsp_tablecustom_[setup var name]": "foo",
