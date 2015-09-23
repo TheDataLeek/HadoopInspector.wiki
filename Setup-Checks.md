@@ -23,3 +23,6 @@
        "hapinsp_tablecustom_[setup var name]": "foo",
        "hapinsp_tablecustom_[setup_var_name]": "bar"
       }
+* JSON fields:
+   * table_status - must be either 'active' or 'inactive'.  If 'inactive', then the runner will not run any checks for this table.
+   * hapinsp_tablecustom_* - the runner will export these as environmental variables.  They'll persist until the end of testing for this table, then be automatically torn-down by the runner.
