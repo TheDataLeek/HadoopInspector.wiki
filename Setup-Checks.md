@@ -1,7 +1,9 @@
-# Setup Checks Objectives - mostly about performance
-* Identify the next partition for a set of checks to run against - just once, rather than in each check
-* Identify whether or not to run checks at all - if no data has changed since the last run
-* Prepare data for faster processing by table checks - perhaps by aggregating it, or extracting changed data from a large non-partitioned table into a smaller table
+# Setup Checks Objectives 
+* Performance-related:
+   * Identify the next partition for a set of checks to run against - just once, rather than in each check
+   * Prepare data for faster processing by table checks - perhaps by aggregating it, or extracting a subset of data (changed or random) from a large non-partitioned table into a smaller table
+* Control-flow-related:
+   * Identify whether or not to run checks at all - if no data has changed since the last run
 
 # Setup Check Requirements
 * Must be in check_dir
