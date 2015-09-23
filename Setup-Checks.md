@@ -8,14 +8,16 @@
 * Filename must start with 'setup_'
 * Must be identified within registry file for table with a check_type of 'setup'
 
-# Runner to Setup Interface - Env Vars provided by runner:
-* hapinsp_instance
-* hapinsp_database
-* hapinsp_table
-* hapinsp_tablecustom_internal_rc_prior
-* hapinsp_tablecustom_[setup var name]_prior
+# Runner to Setup Interface:
+* Env Vars provided by runner:
+**  hapinsp_instance
+** hapinsp_database
+** hapinsp_table
+** hapinsp_tablecustom_internal_rc_prior
+** hapinsp_tablecustom_[setup var name]_prior
 
-# Setup to Runner Interface - json struct printed by setup:
+# Setup to Runner Interface:
+* json struct printed by setup:
 { "rc": "?",
   "hapinsp_tablecustom_[setup var name]": "foo",
   "hapinsp_tablecustom_[setup_var_name]": "bar"
