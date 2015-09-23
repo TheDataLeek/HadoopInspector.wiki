@@ -18,7 +18,7 @@
 
 # Setup to Runner Interface:
 * json struct printed by setup:
-{ "rc": "?",
+   * { "rc": "?",
   "hapinsp_tablecustom_[setup var name]": "foo",
   "hapinsp_tablecustom_[setup_var_name]": "bar"
 }
