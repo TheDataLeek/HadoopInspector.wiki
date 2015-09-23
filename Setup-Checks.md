@@ -10,11 +10,11 @@
 
 # Runner to Setup Interface:
 * Env Vars provided by runner:
-**  hapinsp_instance
-** hapinsp_database
-** hapinsp_table
-** hapinsp_tablecustom_internal_rc_prior
-** hapinsp_tablecustom_[setup var name]_prior
+   * hapinsp_instance
+   * hapinsp_database
+   * hapinsp_table
+   * hapinsp_tablecustom_internal_rc_prior
+   * hapinsp_tablecustom_[setup var name]_prior
 
 # Setup to Runner Interface:
 * json struct printed by setup:
