@@ -8,6 +8,7 @@
    * [Components](https://github.com/willzfarmer/HadoopInspector/wiki/Components)
 
 ## User Guide
+   * [The Registry](https://github.com/willzfarmer/HadoopInspector/wiki/The-Registry)
    * [Setup Checks](https://github.com/willzfarmer/HadoopInspector/wiki/Setup-Checks)
    * [Rule Checks](https://github.com/willzfarmer/HadoopInspector/wiki/Rule-Checks)
    * [Profile Checks](https://github.com/willzfarmer/HadoopInspector/wiki/Profile-Checks)
