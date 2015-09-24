@@ -1,3 +1,5 @@
+This roadmap is highly tentative, especially as we get out more than two months.  But as the roadmap changes we'll update it here.
+
 ### 2015-10-01 - Initial Release
    * Runner: initial release 
    * Web Server: initial release
