@@ -1,25 +1,18 @@
-#### Test Runner
-* Run test from Repos
-* Get config
-* Writes to Test Database
-* Listen for updates
-* Determine next partition to test
-* Hadoop Stats API & Cache
+#### Check Runner
+* Runs checks from repos
+* Writes to Check Result Database
 
-#### Repos & Tests
-* Scripts in table-folders
-* Python modules in table-folders
-* Python modules
+#### Repos & Checks
+* Reusable checks
+* Custom checks
+* Setup, rule, profile, and teardown checks
 
-#### Test Generator
-* Generate tests from DDL, config
+#### Check Result Database
+* Check Result Tables
 
-#### Test Result Database
-* Annotation tables
-* Test Result Tables
-
-#### Test Result Website
+#### Check Result Website
+* Displays check results
 
 #### Web API
-* Get Test Results
-* Annotation reads/writes
+* Provides check results
+
