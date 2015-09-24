@@ -4,5 +4,6 @@
 
 ## Architecture
    * [Components](https://github.com/willzfarmer/HadoopInspector/wiki/Components)
+   * [Setup Checks](https://github.com/willzfarmer/HadoopInspector/wiki/Setup-Checks)
 
 ## User Guide
