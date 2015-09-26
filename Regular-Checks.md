@@ -18,8 +18,6 @@
    * hapinsp_check_mode - from registry
    * hapinsp_table_mode - from setup checks
    * hapinsp_checkvar_* - from ?
-   * hapinsp_tablecustom_internal_rc_prior - from same setup check on the prior run 
-   * hapinsp_tablecustom_[setup var name]_prior - from same setup check on the prior run
 
 # Check to Runner Interface:
 * All communication back to the runner is through a JSON structure printed by the setup check - and captured by the runner.  The only other data captured by the runner is the setup's return code.
