@@ -18,8 +18,9 @@
    * hapinsp_instance
    * hapinsp_database
    * hapinsp_table
-   * hapinsp_tablecustom_internal_rc_prior
-   * hapinsp_tablecustom_[setup var name]_prior
+   * hapinsp_check_mode - from registry
+   * hapinsp_tablecustom_internal_rc_prior - from same setup check on the prior run 
+   * hapinsp_tablecustom_[setup var name]_prior - from same setup check on the prior run
 
 # Setup to Runner Interface:
 * All communication back to the runner is through a JSON structure printed by the setup check - and captured by the runner.  The only other data captured by the runner is the setup's return code.
@@ -31,4 +32,5 @@
       }
 * JSON fields:
    * table_status - must be either 'active' or 'inactive'.  If 'inactive', then the runner will not run any checks for this table.
+   * hapinsp_table_mode - must be one of ['full', 'incremental', or 'auto'].  Will be exported as env var for all checks to access.
    * hapinsp_tablecustom_* - the runner will export these as environmental variables.  They'll persist until the end of testing for this table, then be automatically torn-down by the runner.
