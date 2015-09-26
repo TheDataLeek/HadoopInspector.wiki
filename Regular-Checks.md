@@ -12,9 +12,9 @@
 * All communication is through environmental variables set by the runner.   These env vars come from the registry config, from runner command line arguments, or from a setup-check for that table.
 * Since the test is provided by the local user, it can implement other methods of control - its own config file, its own env vars from .bashrc, etc.
 * Environmental variables set by the runner for a rule check:
-   * hapinsp_instance
-   * hapinsp_database
-   * hapinsp_table
+   * hapinsp_instance - from runner args
+   * hapinsp_database - from runner args
+   * hapinsp_table - from runner args or current table runner is checking
    * hapinsp_check_mode - from registry
    * hapinsp_table_mode - from setup checks
    * hapinsp_checkvar_* - from ?
