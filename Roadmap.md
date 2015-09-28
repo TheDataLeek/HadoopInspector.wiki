@@ -4,15 +4,15 @@ This roadmap is highly tentative, especially as we get out more than two months.
    * Runner: initial release 
    * Web Server: initial release
 
-### 2015-11-01 - Bug Fixes & Refactoring Mostly
+### 2015-11-01 - Solidification
    * Runner: logging
    * Runner: config mgmt
-
-### 2015-12-01 - Functional Release
-   * Runner: support for pure-SQL checks
-   * Runner: parallelism
-   * Runner: improved daemonization
-   * Checks: new reusable quality checks: profiling
+   * Runner: daemonizing
+ 
+### 2015-12-06 - Functional Release
+   * maybe: support for pure-SQL checks
+   * maybe: parallelism
+   * maybe: new reusable quality checks: profiling
 
 ### 2016-01-01 - Bug Fixes & Refactoring Mostly
 
