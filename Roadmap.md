@@ -1,4 +1,5 @@
-This roadmap is highly tentative, especially as we get out more than two months.  But as the roadmap changes we'll update it here.
+This is just a high-level roadmap, more details can be found on the milestones page here:
+    https://github.com/willzfarmer/HadoopInspector/milestones
 
 ### 2015-10-01 - Initial Release
    * Runner: initial release 
