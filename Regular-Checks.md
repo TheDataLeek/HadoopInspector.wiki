@@ -1,6 +1,8 @@
 # Regular Checks Objectives 
 * Run a rule-type check
 * Run a profile-type check
+* Further references:
+  * Sample and reusable checks available on [hadoopinspector_plugins](https://github.com/willzfarmer/hadoopinspector_plugins)
 
 # Setup Check Requirements
 * Must be in check_dir
