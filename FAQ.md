@@ -8,7 +8,7 @@ Answer: data should be tested in both places, but it can be most reliably & effe
    * Consistency testing between two peer tables (ex: for failover in two separate clusters) with a single ETL process loaded data into one - isn't even possible.
   
 
-****Q2: What types of tests should still be performed within the ETL process?
+****Q2: What types of tests should still be performed within the ETL process?****
 
 Answer: since the cost of repair is generally lower when invalid data is caught by the ETL, whatever can be effectively tested at that stage should be.  This includes, for example:
    * testing of logic conditions completely contained within a single batch of data
@@ -16,6 +16,6 @@ Answer: since the cost of repair is generally lower when invalid data is caught 
    * testing of foreign key relationships when practical
 
 
-****Q3: Why not write all test results directly into Hadoop rather than SQLite?
+****Q3: Why not write all test results directly into Hadoop rather than SQLite?****
 
 Answer:  it will eventually, for now, for the sake of development speed, we're writing to SQLite
