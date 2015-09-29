@@ -4,6 +4,8 @@
    * Prepare data for faster processing by table checks - perhaps by aggregating it, or extracting a subset of data (changed or random) from a large non-partitioned table into a smaller table
 * Control-flow-related:
    * Identify whether or not to run checks at all - if no data has changed since the last run
+* Further references:
+   * Sample & reusable checks on [hadoopinspector_plugins](https://github.com/willzfarmer/hadoopinspector_plugins)
 
 # Setup Check Requirements
 * Must be in check_dir
