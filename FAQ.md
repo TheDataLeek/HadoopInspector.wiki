@@ -1,4 +1,4 @@
-****Q1: Why test data at rest rather than before it gets to Hadoop?
+****Q1: Why test data at rest rather than before it gets to Hadoop?****
 
 Answer: data should be tested in both places, but it can be most reliably & effectively tested within its target location since Hadoop has more ways of expressing a test against data at rest than ETL processes have, and have access to all data that's been loaded, not just a single batch.  Specifically:
    * Testing of uniqueness & completeness doesn't work as well in the ETL process since a tested-file may get loaded twice, dropped before load, or in the case of uniqueness may require analysis of multiple batches.
