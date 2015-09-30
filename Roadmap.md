@@ -14,5 +14,7 @@ This is just a high-level roadmap, more details and exact dates can be found on 
    * Runner: add Native-SQL checks
 
 ### 2016-01 - Solidification
+   * TBD
 
 ### 2016-02 - Functional Release 
+   * TBD
