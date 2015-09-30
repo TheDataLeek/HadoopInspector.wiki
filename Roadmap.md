@@ -11,12 +11,8 @@ This is just a high-level roadmap, more details and exact dates can be found on 
    * Runner: daemonizing
  
 ### 2015-12 - Functional Release
-   * maybe: support for pure-SQL checks
-   * maybe: parallelism
-   * maybe: new reusable quality checks: profiling
+   * Runner: add Native-SQL checks
 
-### 2016-01 - Bug Fixes & Refactoring Mostly
+### 2016-01 - Solidification
 
 ### 2016-02 - Functional Release 
-
-### 2016-03 - Bug Fixes & Refactoring Mostly
