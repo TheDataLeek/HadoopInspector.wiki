@@ -6,6 +6,7 @@ Answer: data should be tested in both places, but it can be most reliably & effe
    * Policy testing doesn't even apply to ETL at all.  This includes directory, file & table naming conventions, ownership, file types, compression, security, completeness & freshness of stats, etc.
    * Certain types of tests are difficult to write and get good performance for within ETL - like foreign key constraints across two tables.
    * Consistency testing between two peer tables (ex: for failover in two separate clusters) with a single ETL process loaded data into one - isn't even possible.
+
 So, for this reason HadoopInspector can be used either after final loading or prior in the ETL pipeline by targeting staging tables or interim files.
   
 
