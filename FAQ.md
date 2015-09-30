@@ -20,4 +20,4 @@ Answer: since the cost of repair is generally lower when invalid data is caught 
 
 ****Q3: Why not write all test results directly into Hadoop rather than SQLite?****
 
-Answer:  it will eventually, for now, for the sake of development speed, we're writing to SQLite
+Answer:  The data volumes are generally small, SQLite is ubiquitous and there is some need for transactions - say in annotating bad data.
