@@ -25,11 +25,12 @@
 
 ### Run the checker
 hadoopinspector_runner.py --instance [your inst name] \
-                            --database [your db name] \
-                            --registry-filename /hapinsp/registry.json \
-                            --results-filename /hapinsp/results.sqlite \
-                            --check-dir /hapinsp/checks \
-                            --log-dir /hapinsp/logs \
-                            --report >> /hapinsp/logs/run.log
+                          --database [your db name] \
+                          --registry-filename /hapinsp/registry.json \
+                          --results-filename /hapinsp/results.sqlite \
+                          --check-dir /hapinsp/checks \
+                          --log-dir /hapinsp/logs \
+                          --report >> /hapinsp/logs/run.log
 
 ### Run web server
+server/hadinsp_httpserver.py
