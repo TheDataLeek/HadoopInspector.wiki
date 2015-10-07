@@ -24,12 +24,12 @@
 * See the wiki page on the registry for more info
 
 ### Run the checker
-hadoopinspector_runner.py --instance [your inst name] \
-                          --database [your db name] \
-                          --registry-filename /hapinsp/registry.json \
-                          --results-filename /hapinsp/results.sqlite \
-                          --check-dir /hapinsp/checks \
-                          --log-dir /hapinsp/logs \
+    hadoopinspector_runner.py --instance [your inst name] 
+                          --database [your db name] 
+                          --registry-filename /hapinsp/registry.json 
+                          --results-filename /hapinsp/results.sqlite 
+                          --check-dir /hapinsp/checks 
+                          --log-dir /hapinsp/logs 
                           --report >> /hapinsp/logs/run.log
 
 ### Run web server
