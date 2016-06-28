@@ -15,7 +15,7 @@
 
 ### Build a check directory:
 * ex: $ mkdir /hapinsp/checks
-* Use the checks from hadoopinspector_plugins, and or write your own.  But they must exist in this directory.
+* Use the checks from hadoopinspector_plugins, and or write your own.  But they must be located within the check directory - that you provide to the runner as an argument.
 
 ### Build a log directory:
 * ex: $ mkdir /hapinsp/logs
