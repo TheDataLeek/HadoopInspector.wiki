@@ -1,8 +1,8 @@
 ### Dependencies
 
-* The runner and web server are intended to run on a Hadoop edge node.  However, they should work on nearly any modern Linux distribution, and can also run on Mac OS using Homebrew.   This is because all of the Hadoop dependencies are currently in the tests only.
-* The runner and tests require Python 2.7
-* The existing checks have all been written and testing against Impala 2.1.2.  They can be easily modified to run against Hive.
+* The runner and web server are intended to run on a Hadoop edge node.  However, they should work on nearly any modern Linux distribution, and can also run on Mac OS using Homebrew.   This is because all of the Hadoop dependencies are currently in the checks only.
+* The runner and checks require Python 2.7
+* The existing checks have all been written and tested against Impala 2.3.  They can be easily modified to run against Hive.
 
 ### Installing the Check Runner:
 * $ pip install hadoopinspector
