@@ -5,16 +5,16 @@ This is just a high-level roadmap, more details and exact dates can be found on 
    * Runner: initial release 
    * Web Server: initial release
 
-### 2016-09 - Solidification
+### ????-?? - Solidification
    * Runner: config mgmt
    * Runner: daemonizing
  
-### 2016-12 - Functional Release
+### ????-?? - Functional Release
    * Runner: add Native-SQL checks
    * Runner: add Spark checks
 
-### 2017-06 - Future Placeholder
-   * TBD
+### ????-?? - Future Placeholder
+   * Runner: support tests against postgres
 
 ### 2016-02 - Functional Release 
    * TBD
