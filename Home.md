@@ -5,7 +5,7 @@
    * [Screen Shots](https://github.com/willzfarmer/HadoopInspector/wiki/Screen-Shots)
 
 ## Architecture
-   * [Diagram](https://github.com/willzfarmer/HadoopInspector/wiki/HighLevelArchitecture)
+   * [Diagram](https://github.com/willzfarmer/HadoopInspector/wiki/High-Level-Architecture)
    * [Components](https://github.com/willzfarmer/HadoopInspector/wiki/Components)
 
 ## User Guide
